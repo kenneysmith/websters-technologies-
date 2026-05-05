@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Websters Innovators offers web development, mobile app development, graphic design, digital marketing, SEO optimization, and database management services.">
+    <meta name="keywords" content="web development, mobile app development, graphic design, digital marketing, SEO, database management, Websters Innovators">
+    <meta name="author" content="Websters Innovators">
+    <title>Websters Innovators - Professional Web Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">\r\n    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-image"></div>
+    <header>
+        <h1>WEBSTERS INNOVATORS</h1>
+        <button id="dark-mode-toggle">Toggle Dark Mode</button>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="ram.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Welcome to Websters Innovators</h2>
+            <p>This web page welcomes you to all our services that we offer as the websters.</p>
+        </section>
+        <section>
+            <h2>Testimonials</h2>
+            <div class="testimonial">
+                <p>"Websters Innovators delivered an outstanding website for our business. Highly recommend!"</p>
+                <cite>- Kenney Smith, CEO of TechCorp</cite>
+            </div>
+            <div class="testimonial">
+                <p>"Their mobile app development was top-notch. Professional and timely."</p>
+                <cite>- Kule Kidempa, Startup Founder</cite>
+            </div>
+            <div class="testimonial">
+                <p>"Excellent SEO services that boosted our online presence significantly."</p>
+                <cite>- Kenney Smith, Marketing Manager</cite>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-links">
+            <a href="ram.html">Home</a> |
+            <a href="services.html">Services</a> |
+            <a href="portfolio.html">Portfolio</a> |
+            <a href="faq.html">FAQ</a> |
+            <a href="about.html">About Us</a> |
+            <a href="contact.html">Contact Us</a> |
+            <a href="sitemap.html">Sitemap</a> |
+            <a href="privacy.html">Privacy Policy</a> |
+            <a href="terms.html">Terms of Service</a>
+        </div>
+        <div class="newsletter">
+            <h3>Subscribe to Our Newsletter</h3>
+            <form action="#" method="post">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+        <div class="social-media">
+            <h3>Follow Us</h3>
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        document.getElementById('dark-mode-toggle').addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+        });
+    </script>
+</body>
+</html>

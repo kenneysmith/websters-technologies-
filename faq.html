@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frequently Asked Questions about Websters Innovators services.">
+    <meta name="keywords" content="FAQ, questions, Websters Innovators">
+    <meta name="author" content="Websters Innovators">
+    <title>Websters Innovators - FAQ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">\r\n    <link rel="stylesheet" href="style.css">
+    <script>
+        function toggleAnswer(id) {
+            var answer = document.getElementById(id);
+            if (answer.style.display === "block") {
+                answer.style.display = "none";
+            } else {
+                answer.style.display = "block";
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="background-image"></div>
+    <header>
+        <h1>WEBSTERS INNOVATORS</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="ram.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer('q1')">What services do you offer?</div>
+                <div class="faq-answer" id="q1">We offer web development, mobile app development, graphic design, digital marketing, SEO optimization, database management, networking, system development, CCTV camera installation, and software development.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer('q2')">How long does a project take?</div>
+                <div class="faq-answer" id="q2">Project timelines vary depending on complexity. Simple websites take 2-4 weeks, while complex apps may take 2-6 months. We'll provide a detailed timeline after consultation.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer('q3')">Do you provide maintenance after project completion?</div>
+                <div class="faq-answer" id="q3">Yes, we offer ongoing maintenance and support packages to keep your website or app updated and secure.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer('q4')">What is your pricing structure?</div>
+                <div class="faq-answer" id="q4">Pricing depends on the project scope. We provide custom quotes after discussing your requirements. Contact us for a free consultation.</div>
+            </div>
+        </section>
+    </main>
+    <footer class="social-media">
+        <h3>Follow Us</h3>
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </footer>
+</body>
+</html>
